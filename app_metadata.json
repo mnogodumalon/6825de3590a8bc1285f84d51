@@ -1,0 +1,417 @@
+{
+  "appgroup_id": "6825de3590a8bc1285f84d51",
+  "appgroup_name": "Seneca \u00dcbungsheft",
+  "apps": {
+    "briefe": {
+      "app_id": "6825de1b20069498f6b60888",
+      "name": "Briefe",
+      "controls": {
+        "brief_nummer": {
+          "identifier": "brief_nummer",
+          "label": "Briefnummer",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": null
+        },
+        "brief_titel": {
+          "identifier": "brief_titel",
+          "label": "Titel des Briefes",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "brief_kommentar": {
+          "identifier": "brief_kommentar",
+          "label": "Kommentar (optional)",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "uebungen": {
+      "app_id": "6825de1fd39ac5676747ae19",
+      "name": "\u00dcbungen",
+      "controls": {
+        "uebung_brief": {
+          "identifier": "uebung_brief",
+          "label": "Zugeh\u00f6riger Brief",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6825de1b20069498f6b60888"
+        },
+        "uebung_typ": {
+          "identifier": "uebung_typ",
+          "label": "\u00dcbungstyp",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "verstaendnisfrage": "Verst\u00e4ndnisfrage",
+            "uebersetzung": "\u00dcbersetzung",
+            "diskussion": "Diskussion",
+            "freitext": "Freitext"
+          }
+        },
+        "uebung_text": {
+          "identifier": "uebung_text",
+          "label": "\u00dcbungstext",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "uebung_hinweis": {
+          "identifier": "uebung_hinweis",
+          "label": "Hinweis (optional)",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    },
+    "seneca_uebungsheft": {
+      "app_id": "6825de3595ef475dd6f958ff",
+      "name": "Seneca \u00dcbungsheft",
+      "controls": {
+        "hintergrund_farbe_1_hell": {
+          "identifier": "hintergrund_farbe_1_hell",
+          "label": "Hintergrund-Farbe 1 hell",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hintergrund_farbe_2_hell": {
+          "identifier": "hintergrund_farbe_2_hell",
+          "label": "Hintergrund-Farbe 2 hell",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hintergrund_bild_hell": {
+          "identifier": "hintergrund_bild_hell",
+          "label": "Hintergrund-Bild hell",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "dummy": {
+          "identifier": "dummy",
+          "label": "Dummy",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "app_id": {
+          "identifier": "app_id",
+          "label": "App-ID",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "beschriftung": {
+          "identifier": "beschriftung",
+          "label": "Beschriftung",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "icon": {
+          "identifier": "icon",
+          "label": "Icon",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "beschreibung": {
+          "identifier": "beschreibung",
+          "label": "Beschreibung",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "parameter_identifizierer": {
+          "identifier": "parameter_identifizierer",
+          "label": "Parameter-Identifizierer",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "parameter_ist_pflichtfeld": {
+          "identifier": "parameter_ist_pflichtfeld",
+          "label": "Parameter ist Pflichtfeld",
+          "type": "bool",
+          "subtype": null,
+          "fulltype": "bool"
+        },
+        "title": {
+          "identifier": "title",
+          "label": "Title",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "target": {
+          "identifier": "target",
+          "label": "Target",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "url": {
+          "identifier": "url",
+          "label": "URL",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "breite_mobil2": {
+          "identifier": "breite_mobil2",
+          "label": "Breite (Mobil)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "breite_tablet": {
+          "identifier": "breite_tablet",
+          "label": "Breite (Tablet)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "spalte_tablet": {
+          "identifier": "spalte_tablet",
+          "label": "Spalte (Tablet)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "hoehe_desktop": {
+          "identifier": "hoehe_desktop",
+          "label": "H\u00f6he (Desktop)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "hoehe_widescreen": {
+          "identifier": "hoehe_widescreen",
+          "label": "H\u00f6he (Widescreen)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "hoehe_fullhd": {
+          "identifier": "hoehe_fullhd",
+          "label": "H\u00f6he (FullHD)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "spalte_fullhd": {
+          "identifier": "spalte_fullhd",
+          "label": "Spalte (FullHD)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "darstellung": {
+          "identifier": "darstellung",
+          "label": "Darstellung",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "karte": "Karte",
+            "titel": "Titel"
+          }
+        },
+        "text_farbe_hell": {
+          "identifier": "text_farbe_hell",
+          "label": "Text-Farbe hell",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "template": {
+          "identifier": "template",
+          "label": "Template",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "breite_widescreen": {
+          "identifier": "breite_widescreen",
+          "label": "Breite (Widescreen)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "breite_fullhd": {
+          "identifier": "breite_fullhd",
+          "label": "Breite (FullHD)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "hintergrund": {
+          "identifier": "hintergrund",
+          "label": "Hintergrund",
+          "type": "lookup",
+          "subtype": "select",
+          "fulltype": "lookup/select",
+          "lookup_data": {
+            "einfache_farbe": "Einfache Farbe",
+            "linearer_farbverlauf": "Linearer Farbverlauf",
+            "kreisfoermiger_farbverlauf": "Kreisf\u00f6rmiger Farbverlauf",
+            "bild": "Bild"
+          }
+        },
+        "text_farbe_dunkel": {
+          "identifier": "text_farbe_dunkel",
+          "label": "Text-Farbe dunkel",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hintergrund_farbe_1_dunkel": {
+          "identifier": "hintergrund_farbe_1_dunkel",
+          "label": "Hintergrund-Farbe 1 dunkel",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hintergrund_farbe_2_dunkel": {
+          "identifier": "hintergrund_farbe_2_dunkel",
+          "label": "Hintergrund-Farbe 2 dunkel",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "hintergrund_bild_dunkel": {
+          "identifier": "hintergrund_bild_dunkel",
+          "label": "Hintergrund-Bild dunkel",
+          "type": "file",
+          "subtype": null,
+          "fulltype": "file"
+        },
+        "css_class": {
+          "identifier": "css_class",
+          "label": "CSS-Class",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text"
+        },
+        "uebergeordnetes_panel": {
+          "identifier": "uebergeordnetes_panel",
+          "label": "\u00dcbergeordnetes Panel",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6825de3595ef475dd6f958ff"
+        },
+        "reihenfolge": {
+          "identifier": "reihenfolge",
+          "label": "Reihenfolge",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "spalte_mobil2": {
+          "identifier": "spalte_mobil2",
+          "label": "Spalte (Mobil)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "hoehe_mobil2": {
+          "identifier": "hoehe_mobil2",
+          "label": "H\u00f6he (Mobil)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "hoehe_tablet": {
+          "identifier": "hoehe_tablet",
+          "label": "H\u00f6he (Tablet)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "spalte_desktop": {
+          "identifier": "spalte_desktop",
+          "label": "Spalte (Desktop)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "breite_tablet2": {
+          "identifier": "breite_tablet2",
+          "label": "Breite (Desktop)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        },
+        "spalte_widescreen": {
+          "identifier": "spalte_widescreen",
+          "label": "Spalte (Widescreen)",
+          "type": "number",
+          "subtype": null,
+          "fulltype": "number",
+          "precision": 0
+        }
+      }
+    },
+    "loesungen": {
+      "app_id": "6825de2080bcced770401744",
+      "name": "L\u00f6sungen",
+      "controls": {
+        "loesung_uebung": {
+          "identifier": "loesung_uebung",
+          "label": "Zugeh\u00f6rige \u00dcbung",
+          "type": "applookup",
+          "subtype": "select",
+          "fulltype": "applookup/select",
+          "lookup_app": "https://my.living-apps.de/rest/apps/6825de1fd39ac5676747ae19"
+        },
+        "loesung_text": {
+          "identifier": "loesung_text",
+          "label": "L\u00f6sungstext",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        },
+        "loesung_kommentar": {
+          "identifier": "loesung_kommentar",
+          "label": "Kommentar (optional)",
+          "type": "string",
+          "subtype": "textarea",
+          "fulltype": "string/textarea"
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Briefe",
+      "\u00dcbungen",
+      "Seneca \u00dcbungsheft",
+      "L\u00f6sungen"
+    ]
+  }
+}
